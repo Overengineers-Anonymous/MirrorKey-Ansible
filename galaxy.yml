@@ -34,7 +34,7 @@ tags:
   - secret
   - bitwarden
   - bitwarden_secrets_manager
-  - mirror-key
+  - mirror_key
 
 # The URL of the originating SCM repository
 repository: https://github.com/Overengineers-Anonymous/MirrorKey-Ansible

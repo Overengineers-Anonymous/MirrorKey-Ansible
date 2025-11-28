@@ -27,7 +27,7 @@ jobs:
         id: collection_version
         uses: mikefarah/yq@master
         with:
-          cmd: yq '.version' '${{ env.COLLECTION_PATH }}/galaxy.yml'
+          cmd: yq '.version' 'galaxy.yml'
 
       - name: Assert collection version matches tag
         run: |
